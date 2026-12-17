@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hwagim033-beep.github.io/banseok-cheongju/sitemap.xml
